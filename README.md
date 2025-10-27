@@ -1,0 +1,1 @@
+# cursor-reg-tool-releases
